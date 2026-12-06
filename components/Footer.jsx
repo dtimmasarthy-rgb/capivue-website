@@ -83,13 +83,13 @@ export default function Footer() {
         <div>
           <h3 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Resources & Legal</h3>
           <ul className="space-y-3 text-sm">
-            {/* Note: Using /blog since you confirmed the folders are under /blog */}
             <li><Link href="/blog" className="hover:text-white transition-colors">Insights & Briefings</Link></li>
             <li><Link href="/faq" className="hover:text-white transition-colors">Enterprise FAQ</Link></li>
-            {/* Note: Pointing directly to /privacy and /terms matching your actual folder structure */}
-            <li><Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link></li>
-            <li><Link href="/terms" className="hover:text-white transition-colors">Terms of Service</Link></li>
-            <li><Link href="/dpa" className="hover:text-white transition-colors">Data Processing Agreement (DPA)</Link></li>
+            <li><Link href="/legal/privacy" className="hover:text-white transition-colors">Privacy Policy</Link></li>
+            <li><Link href="/legal/terms" className="hover:text-white transition-colors">Terms of Service</Link></li>
+            <li><Link href="/legal/refund" className="hover:text-white transition-colors">Refund &amp; Cancellation Policy</Link></li>
+            <li><Link href="/legal/dpa" className="hover:text-white transition-colors">Data Processing Agreement (DPA)</Link></li>
+            <li><Link href="/legal/cookies" className="hover:text-white transition-colors">Cookie Policy</Link></li>
           </ul>
         </div>
 

@@ -17,7 +17,7 @@ export default function DPA() {
   const subprocessors = [
     { name: "Microsoft Azure", activity: "Primary cloud compute, PostgreSQL database & encrypted storage", location: "Central India (Pune) (US/EU on request)", safeguards: "ISO 27001, SOC 2 Type II, AES-256 at rest" },
     { name: "Microsoft Azure AI", activity: "Enterprise LLM inference (requirement analysis & drafting)", location: "Azure Enterprise Tenant (or Customer BYOK)", safeguards: "Contractual Zero Data Retention; no model training" },
-    { name: "Stripe", activity: "Subscription payment processing & tax invoicing", location: "Global / India", safeguards: "PCI-DSS Level 1 certified payment processor" },
+    { name: "Dodo Payments", activity: "Subscription payment processing, invoicing & tax collection", location: "Merchant of Record (Global / India)", safeguards: "PCI-DSS compliant payment processor" },
     { name: "Resend", activity: "Transactional system alerts & workspace invite delivery", location: "United States", safeguards: "Metadata-only delivery logs; zero RFP content" }
   ];
 

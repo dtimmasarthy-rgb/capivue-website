@@ -91,7 +91,7 @@ export default function PrivacyPolicy() {
                     <strong className="text-[#0B1220]">Integration Credentials:</strong> OAuth 2.0 access/refresh tokens and API keys configured for authorized third-party connectors (Microsoft SharePoint, OneDrive, Microsoft Teams, Salesforce, and Custom REST / Webhook endpoints), which are encrypted immediately at rest using Fernet symmetric cryptography.
                   </li>
                   <li>
-                    <strong className="text-[#0B1220]">Billing & Subscription Metadata:</strong> Corporate billing contact details, GST/tax identifiers, and subscription tier metadata processed via our payment processor (Stripe). Capivue never stores raw credit card numbers on its servers.
+                    <strong className="text-[#0B1220]">Billing & Subscription Metadata:</strong> Corporate billing contact details, GST/tax identifiers, and subscription tier metadata processed by our Merchant of Record, Dodo Payments. Capivue does not store raw credit card numbers, CVV codes, or banking credentials on its servers.
                   </li>
                   <li>
                     <strong className="text-[#0B1220]">Security & Operational Telemetry:</strong> Workspace audit logs, API rate-limiting logs, IP addresses, and system error diagnostics required to maintain service availability and investigate security events.
@@ -160,7 +160,7 @@ export default function PrivacyPolicy() {
                 <ul className="space-y-3 text-[17px] text-slate-700 leading-[1.75]">
                   <li><strong className="text-[#0B1220]">Microsoft Azure (Central India — US/EU on request):</strong> Cloud hosting, PostgreSQL database, and encrypted blob storage.</li>
                   <li><strong className="text-[#0B1220]">Microsoft Azure AI (Enterprise Tenant / Customer BYOK):</strong> Zero-retention LLM inference for document analysis and drafting.</li>
-                  <li><strong className="text-[#0B1220]">Stripe (Global / India):</strong> Subscription billing and payment processing.</li>
+                  <li><strong className="text-[#0B1220]">Dodo Payments (Merchant of Record):</strong> Subscription billing, invoicing, and tax collection.</li>
                   <li><strong className="text-[#0B1220]">Resend (United States):</strong> Transactional system emails and workspace invitations (metadata only; zero requirement document content transmitted).</li>
                 </ul>
               </div>
